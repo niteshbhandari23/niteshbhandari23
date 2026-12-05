@@ -20,14 +20,6 @@ B.Tech AI & ML undergrad focused on building practical AI systems, privacy-first
 | **[KURAL](https://github.com/niteshbhandari23)** | A hackathon-built, screen-free, multilingual AI interactive smart toy shaped like a Thanjavur Thalaiyatti Bommai, powered by an ESP32-S3 microcontroller. | Prototype |
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=niteshbhandari23&show_icons=true&theme=tokyonight&hide_border=true" alt="Nitesh's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=niteshbhandari23&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</p>
-
 ---
 
 ### 📫 Connect with Me
